@@ -35,4 +35,4 @@ The file path must be correct
 Emails must be one per line
 Invalid or empty lines are ignored
 🔗 More
-If you need more information or support, join @machitools.
+If you need more information or support, join t.me/machitools.
